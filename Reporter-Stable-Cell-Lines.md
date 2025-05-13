@@ -1,0 +1,2 @@
+[Reporter stable cell lines](https://www.creative-biogene.com/products/reporter-stable-cell-lines.html) serve as invaluable tools for scientific research, facilitating the expression of reporter proteins engineered through the integration of reporter expression cassettes into cell genomes using plasmid or lentivirus vectors. Commonly utilized in life science and biotechnology studies, these reporter genes, such as green fluorescent protein (GFP), red fluorescent protein (RFP), luciferase, and secreted alkaline phosphatase (SEAP), offer visual identification.
+
